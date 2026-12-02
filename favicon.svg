@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="moogoong">
+  <rect x="0" y="0" width="100" height="100" rx="22" ry="22" fill="#1F2022"/>
+  <g transform="translate(-21.5638 -47.8770) scale(0.204176)">
+    <path d="M 158.50,514.00 L 158.50,446.50 A 56.50,56.50 0 0 1 215.00,390.00 C 272.00,390.00 284.97,491.50 353.00,491.50 C 417.62,491.50 431.00,390.50 491.00,390.50 A 53.50,53.50 0 0 1 544.50,444.00 L 544.50,514.00"
+          fill="none" stroke="#FFFFFF" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 143.75,579.00 Q 350.50,533.80 557.25,579.00"
+          fill="none" stroke="#C9332B" stroke-width="21.000" stroke-linecap="round"/>
+  </g>
+</svg>
